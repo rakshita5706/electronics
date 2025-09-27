@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electronics Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      /* Background image added here */
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color:rgb(94, 16, 16);
+    }
+    p {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 40px;
+      font-weight: 500;
+      text-shadow: 1px 1px 6px rgba(46, 90, 126, 0.8);
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .product-card {
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 12px;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      width: 260px;
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    /* Hover effect: scale + slight raise */
+    .product-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.35);
+    }
+    .product-card img {
+      max-width: 100%;
+      height: 160px;
+      object-fit: contain;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    /* Slight zoom on image hover too */
+    .product-card:hover img {
+      transform: scale(1.1);
+    }
+    .product-name {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 10px 0 8px 0;
+      color: #333;
+      text-shadow: none;
+    }
+    .product-price {
+      color: #27ae60;
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+     
+    }
+    .add-cart {
+      display: inline-block;
+      padding: 12px 20px;
+      background-color: #2980b9;
+      color: white;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 8px rgba(41, 128, 185, 0.4);
+    }
+    a.add-cart:hover {
+      background-color: #1f6391;
+      box-shadow: 0 8px 15px rgba(31, 99, 145, 0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to Electronics Shopping Page</h1>
+  <p>All types of electronic devices are available here</p>
+
+  <div class="products">
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlF3_UcPQdGdfXj6hng8ElNC_GEAlyPgIngQ&s" alt="Smartphone X12" />
+      <div class="product-name">Smartphone X12</div>
+      <div class="product-price">₹54,000</div>
+      <div class="buttons">
+       <button class="add-cart" onclick="mobile()">view-details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRInwp3KwXrDSLlYu5VB6A5wwEG-yblJD_EOw&s" alt="Laptop Pro 15 inch" />
+      <div class="product-name">Laptop Pro 15"</div>
+      <div class="product-price">₹1,50,000</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="laptop()">view-details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUueaZ_MyuoAsTBb6Hy84PA30GBF_zwzZ3_A&s" alt="Wireless Headphones" />
+      <div class="product-name">Wireless Headphones</div>
+      <div class="product-price">₹1,999</div>
+      <div class="buttons">
+       <button class="add-cart" onclick="headphone()">view-details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRycJFC-K_NUePTxMzv8IK4t35M69QY_Un3iA&s" alt="Smartwatch Series 5" />
+      <div class="product-name">Smartwatch Series 5</div>
+      <div class="product-price">₹2,990</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="watch()">view-details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh48ei1OkOC1URIJ5VSCSf9g2q0Cd9qWq-ww&s" alt="Tablet Plus 10 inch" />
+      <div class="product-name">Tablet Plus 10"</div>
+      <div class="product-price">₹4,990</div>
+      <div class="buttons">
+       <button class="add-cart" onclick="tablet()">view-details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvfTWEF8hQN4dGdCPa_Ef_rPzwXWaUX4gQ9Q&s" alt="Bluetooth Speaker" />
+      <div class="product-name">Bluetooth Speaker</div>
+      <div class="product-price">₹6,500</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="speaker()">view-details</button>
+      </div>
+    </div>
+
+  </div>
+  <script>
+    
+    function mobile(){
+      window.location.href="/mobile";
+    }
+
+    function laptop(){
+      window.location.href="/laptop";
+    }
+
+    function headphone(){
+      window.location.href="/headphone";
+    }
+
+    function watch(){
+      window.location.href="/watch";
+    }
+    function speaker(){
+      window.location.href="/speaker";
+    }
+
+    function tablet(){
+      window.location.href="/tablet";
+    }
+  </script>
+
+</body>
+</html>

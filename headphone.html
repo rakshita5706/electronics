@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electronics Shop</title>
+  <style>
+    body {
+     font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwxwCWLtDMqxlJ_fjAF9YVNY_FNIjfY8CjxA&s');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: white;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 50px;
+      color: #fff;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+	  color:black;
+    }
+    p {
+      text-align: center;
+      font-size: 20px;
+      color: #5c5858;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .product-card {
+      background-color: rgb(238, 233, 233);
+      border-radius: 8px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+      width: 250px;
+      padding: 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+      transform-style: preserve-3d;
+      cursor: pointer;
+      will-change: transform;
+      perspective: 1000px;
+    }
+    .product-card img {
+      max-width: 100%;
+      height: 150px;
+      object-fit: contain;
+      margin-bottom: 15px;
+      pointer-events: none;
+    }
+    .product-name {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 10px 0 5px 0;
+      color: #2c3e50;
+    }
+    .product-price {
+      color: brown;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .btn{
+      text-align: center;
+    }
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .add-cart {
+      background-color: #27ae60;
+      color: white;
+    }
+    .add-cart:hover {
+      background-color: #219150;
+    }
+    .view-details {
+      background-color: #2980b9;
+      color: white;
+    }
+    .view-details:hover {
+      background-color: #1f6391;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HEADPHONE COLLECTIONS</h1>
+  
+  <p>Headphone for work, gaming, and all types of laptops are available</p>
+  <div class="products">
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcj0IW7ZjdKsW8LgQPxC7UwbFN3nIplvPpsg&s" alt="Asus Laptop" />
+      <div class="product-name">Asus Headphone</div>
+      <div class="product-price">₹5,000</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="alert('Added Asus Laptop to cart!')">Add to Cart</button>
+        <button class="view-details" onclick="alert('Asus Laptop: 15.6-inch, Intel i5, 8GB RAM, 256GB SSD')">View Details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7JSHypkRlpnH1aKJG0g3CFgy-K0vMTP4AYw&s" alt="Lenovo Laptop" />
+      <div class="product-name">Lenovo Headphone</div>
+      <div class="product-price">₹6,000</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="alert('Added Lenovo Laptop to cart!')">Add to Cart</button>
+        <button class="view-details" onclick="alert('Lenovo Laptop: 14-inch, AMD Ryzen 5, 8GB RAM, 512GB SSD')">View Details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwkq73h8ouNibIJ5u-CUDwBnqIGf8iOVYiAA&s" alt="Dell Laptop" />
+      <div class="product-name">Boat Headphone</div>
+      <div class="product-price">₹6,999</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="alert('Added Dell Laptop to cart!')">Add to Cart</button>
+        <button class="view-details" onclick="alert('Dell Laptop: 15.6-inch, Intel i7, 16GB RAM, 512GB SSD')">View Details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2y8tzyGf3UEUeUttjasYuNnPkMqhIm43EA&s" alt="HP Laptop" />
+      <div class="product-name">Noise Headphone</div>
+      <div class="product-price">₹4,990</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="alert('Added HP Laptop to cart!')">Add to Cart</button>
+        <button class="view-details" onclick="alert('HP Laptop: 14-inch, Intel i5, 8GB RAM, 256GB SSD')">View Details</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJmjRaeIi3yQOb5BSpIH73Q0cK9HgB18IaMw&s" alt="Apple Laptop" />
+      <div class="product-name">Apple Headphone</div>
+      <div class="product-price">₹6,500</div>
+      <div class="buttons">
+        <button class="add-cart" onclick="alert('Added Apple Laptop to cart!')">Add to Cart</button>
+        <button class="view-details" onclick="alert('Apple Laptop: MacBook Air, M1 Chip, 8GB RAM, 256GB SSD')">View Details</button>
+       
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const cards = document.querySelectorAll('.product-card');
+
+    cards.forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left; // x position within the card
+        const y = e.clientY - rect.top;  // y position within the card
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        // Calculate rotation - max 10deg tilt
+        const rotateX = ((y - centerY) / centerY) * 10;
+        const rotateY = ((x - centerX) / centerX) * 10;
+
+        // Apply transform with scale up a bit
+        card.style.transform = `rotateX(${-rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        // Reset transform on mouse leave
+        card.style.transform = 'rotateX(0) rotateY(0) scale(1)';
+      });
+    });
+  </script>
+  
+
+</body>
+</html>
